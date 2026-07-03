@@ -1,1 +1,1 @@
-FROM docker.io/evolutionapi/evolution-api:latest
+FROM atendai/evolution-api:latest
