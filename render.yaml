@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: vagalume90-whatsapp
+    runtime: docker
+    repo: https://github.com/atendai/evolution-api.git
+    plan: free
+    envVars:
+      - key: SERVER_URL
+        value: http://localhost:8080
+      - key: AUTHENTICATION_TYPE
+        value: apikey
+      - key: AUTHENTICATION_API_KEY
+        value: Vagalume90@WhatsAPI2026
