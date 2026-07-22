@@ -1,6 +1,7 @@
 {
   "name": "whatsapp-api",
   "version": "1.0.0",
+  "description": "API simples de WhatsApp com Baileys para Vagalume90",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
